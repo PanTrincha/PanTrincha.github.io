@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HechoConAmor-Villarrica</title>
+    <meta name="description" content="Artesanía con alma, tradición con pasión. Pintura, restauración y tarjetas artesanales.">
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Iconos (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-decoration-top"></div>
+        <div class="container header-content">
+            <i data-lucide="sparkles" class="header-icon"></i>
+            <h1 class="header-title">HechoConAmor-Villarrica</h1>
+            <i data-lucide="sparkles" class="header-icon"></i>
+        </div>
+        <div class="header-ornament">
+            <div class="ornament-line"></div>
+            <div class="ornament-dot"></div>
+            <div class="ornament-line"></div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg">
+            <img src="imagenes/virge.png" alt="Virgen">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle">Trabajos Artesanales</p>
+            <h2 class="hero-title">Hecho a mano, Hecho con amor</h2>
+            <p class="hero-description">
+                Todas tiene su propia historia
+            </p>
+        </div>
+        <div class="scroll-indicator">
+            <span>Descubre más</span>
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS (TABS) -->
+    <section class="services bg-texture">
+        <div class="container">
+            <!-- Tabs Navigation -->
+            <div class="tabs-nav">
+                <button class="tab-btn active" data-tab="pintura">
+                    <i data-lucide="brush"></i>
+                    Pinturas
+                </button>
+                <button class="tab-btn" data-tab="restauracion">
+                    <i data-lucide="hammer"></i>
+                    Restauración
+                </button>
+                <button class="tab-btn" data-tab="tarjetas">
+                    <i data-lucide="credit-card"></i>
+                    Tarjetas
+                </button>
+            </div>
+
+            <!-- Tab Content: Pintura -->
+            <div class="tab-content active" id="pintura">
+                <div class="service-grid">
+                    <div class="service-image-wrapper">
+                        <div class="carousel-container">
+                            <div class="carousel-track">
+                                <div class="carousel-slide">
+                                    <div class="image-glow"></div>
+                                    <div class="service-image">
+                                        <img src="imagenes/pintura 1.png" alt="Arte en Pintura 1">
+                                    </div>
+                                </div>
+                                <div class="carousel-slide">
+                                    <div class="image-glow"></div>
+                                    <div class="service-image">
+                                        <img src="imagenes/pint.png" alt="Arte en Pintura 2">
+                                    </div>
+                                </div>
+                                <div class="carousel-slide">
+                                    <div class="image-glow"></div>
+                                    <div class="service-image">
+                                        <img src="imagenes/pint.png" alt="Arte en Pintura 3">
+                                    </div>
+                                </div>
+                                <div class="carousel-slide">
+                                    <div class="image-glow"></div>
+                                    <div class="service-image">
+                                        <img src="imagenes/pint.png" alt="Arte en Pintura 4">
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-btn carousel-prev" data-carousel="pintura-carousel">
+                                <i data-lucide="chevron-left"></i>
+                            </button>
+                            <button class="carousel-btn carousel-next" data-carousel="pintura-carousel">
+                                <i data-lucide="chevron-right"></i>
+                            </button>
+                            <div class="carousel-dots" id="pintura-carousel"></div>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <div class="service-header">
+                            <i data-lucide="brush" class="service-icon"></i>
+                            <h2>Arte en Pintura</h2>
+                        </div>
+                        <p class="service-description">
+                            Transformamos tu pedido en realidad con pinceladas de creatividad.
+                        </p>
+                        <ul class="feature-list">
+                            <li><span class="dot"></span>Pintura decorativa sobre cerámica y madera</li>
+                            <li><span class="dot"></span>Técnicas tradicionales y contemporáneas</li>
+                            <li><span class="dot"></span>Diseños personalizados según tu visión</li>
+                        </ul>
+                        <button class="btn-primary">Solicitar Presupuesto</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Content: Restauración -->
+            <div class="tab-content" id="restauracion">
+                <div class="service-grid">
+                    <div class="service-image-wrapper">
+                        <div class="carousel-container">
+                            <div class="carousel-track">
+                                <div class="carousel-slide">
+                                    <div class="image-glow"></div>
+                                    <div class="service-image">
+                                        <img src="imagenes/remodelacion 1.png" alt="Restauración 1">
+                                    </div>
+                                </div>
+                                <div class="carousel-slide">
+                                    <div class="image-glow"></div>
+                                    <div class="service-image">
+                                        <img src="imagenes/vig 2.png" alt="Restauración 2">
+                                    </div>
+                                </div>
+                                <div class="carousel-slide">
+                                    <div class="image-glow"></div>
+                                    <div class="service-image">
+                                        <img src="imagenes/vig 2.png" alt="Restauración 3">
+                                    </div>
+                                </div>
+                                <div class="carousel-slide">
+                                    <div class="image-glow"></div>
+                                    <div class="service-image">
+                                        <img src="imagenes/vig 2.png" alt="Restauración 4">
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-btn carousel-prev" data-carousel="restauracion-carousel">
+                                <i data-lucide="chevron-left"></i>
+                            </button>
+                            <button class="carousel-btn carousel-next" data-carousel="restauracion-carousel">
+                                <i data-lucide="chevron-right"></i>
+                            </button>
+                            <div class="carousel-dots" id="restauracion-carousel"></div>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <div class="service-header">
+                            <i data-lucide="hammer" class="service-icon"></i>
+                            <h2>Restauración de figuras y antiguedades</h2>
+                        </div>
+                        <p class="service-description">
+                            Devolvemos la vida a piezas con historia. para que recuperen su esplendor original.
+                        </p>
+                        <ul class="feature-list">
+                            <li><span class="dot"></span>Restauración de figuras antiguos</li>
+                            <li><span class="dot"></span>Recuperación de acabados originales</li>
+                            <li><span class="dot"></span>Acabados premium</li>
+                        </ul>
+                        <button class="btn-primary">Solicitar Presupuesto</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Content: Tarjetas -->
+            <div class="tab-content" id="tarjetas">
+                <div class="service-grid">
+                    <div class="service-image-wrapper">
+                        <div class="carousel-container">
+                            <div class="carousel-track">
+                                <div class="carousel-slide">
+                                    <div class="image-glow"></div>
+                                    <div class="service-image">
+                                        <img src="imagenes/targeta 1.png" alt="Tarjetas 1">
+                                    </div>
+                                </div>
+                                <div class="carousel-slide">
+                                    <div class="image-glow"></div>
+                                    <div class="service-image">
+                                        <img src="imagenes/car.png" alt="Tarjetas 2">
+                                    </div>
+                                </div>
+                                <div class="carousel-slide">
+                                    <div class="image-glow"></div>
+                                    <div class="service-image">
+                                        <img src="imagenes/car.png" alt="Tarjetas 3">
+                                    </div>
+                                </div>
+                                <div class="carousel-slide">
+                                    <div class="image-glow"></div>
+                                    <div class="service-image">
+                                        <img src="imagenes/car.png" alt="Tarjetas 4">
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-btn carousel-prev" data-carousel="tarjetas-carousel">
+                                <i data-lucide="chevron-left"></i>
+                            </button>
+                            <button class="carousel-btn carousel-next" data-carousel="tarjetas-carousel">
+                                <i data-lucide="chevron-right"></i>
+                            </button>
+                            <div class="carousel-dots" id="tarjetas-carousel"></div>
+                        </div>
+                    </div>
+                    <div class="service-info">
+                        <div class="service-header">
+                            <i data-lucide="credit-card" class="service-icon"></i>
+                            <h2>Tarjetas Artesanales</h2>
+                        </div>
+                        <p class="service-description">
+                            Papelería exclusiva hecha a mano. Tarjetas de presentación e invitaciones con técnicas de impresión artesanal.
+                        </p>
+                        <ul class="feature-list">
+                            <li><span class="dot"></span>Targetas personalizadas</li>
+                            <li><span class="dot"></span>Material de alta calidad</li>
+                            <li><span class="dot"></span>Foil dorado y acabados premium</li>
+                            <li><span class="dot"></span>Caligrafía personalizada</li>
+                        </ul>
+                        <button class="btn-primary">Solicitar Presupuesto</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UBICACIÓN -->
+    <section class="location">
+        <div class="container">
+            <div class="section-header">
+                <h2>Visítanos</h2>
+                <div class="header-ornament">
+                    <div class="ornament-line"></div>
+                    <i data-lucide="map-pin" class="ornament-icon"></i>
+                    <div class="ornament-line"></div>
+                </div>
+            </div>
+            <div class="location-grid">
+                <div class="map-wrapper">
+                    <div class="map-glow"></div>
+                    <iframe src="https://maps.app.goo.gl/jvHSqpuYNcHfuN4D7" width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy">
+                    </iframe>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+                        <div>
+                            <h3>Dirección</h3>
+                            <p>Calle estrella, <br>Lomas valentinas, Villarrica , Paraguay</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i data-lucide="clock"></i></div>
+                        <div>
+                            <h3>Horario</h3>
+                            <p>Lunes a Viernes: 10:00 - 19:00<br>Sábados: 10:00 - 14:00</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i data-lucide="phone"></i></div>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>0992 406 245</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <i data-lucide="sparkles"></i>
+                <span>HechoConAmor-Villarrica</span>
+                <i data-lucide="sparkles"></i>
+            </div>
+            <p class="footer-tagline">Hecho a mano, Hecho con amor</p>
+            <div class="footer-divider"></div>
+            <p class="footer-copyright">© 2026 HechoConAmor-Villarrica. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
